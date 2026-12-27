@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Beneath the Surface — Prompted.daily</title>
+<meta name="description" content="The creed behind Prompted.daily, and why a submarine rides beneath every cover. Don't just read the news. Go deeper." />
+
+<link rel="canonical" href="https://prompteddaily.com/beneath-the-surface/" />
+
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Beneath the Surface" />
+<meta property="og:description" content="The creed behind Prompted.daily, and why a submarine rides beneath every cover. Don't just read the news. Go deeper." />
+<meta property="og:site_name" content="Prompted.daily" />
+<meta property="og:url" content="https://prompteddaily.com/beneath-the-surface/" />
+<meta property="og:image" content="https://prompteddaily.com/beneath-the-surface/header.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Beneath the Surface" />
+<meta name="twitter:description" content="The creed behind Prompted.daily, and why a submarine rides beneath every cover. Don't just read the news. Go deeper." />
+<meta name="twitter:image" content="https://prompteddaily.com/beneath-the-surface/header.jpg" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,900&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23E8A33D'/%3E%3C/svg%3E" />
+
+<style>
+  :root{
+    --navy:#16162b; --navy-deep:#101024;
+    --ivory:#ECE6D8; --ivory-soft:#E6E0D2; --ivory-dim:#8f8fa6;
+    --amber:#E8A33D; --hairline:rgba(236,230,216,.10); --hairline-2:rgba(236,230,216,.06);
+    --serif:"Fraunces",Georgia,serif;
+    --read:"Newsreader",Georgia,"Times New Roman",serif;
+    --sans:"IBM Plex Sans",system-ui,sans-serif;
+    --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  }
+  *{ box-sizing:border-box; }
+  html{ scroll-behavior:smooth; }
+  body{
+    margin:0; color:var(--ivory);
+    background:radial-gradient(120% 70% at 50% -8%, #1c1c38 0%, var(--navy) 46%, var(--navy-deep) 100%);
+    background-attachment:fixed;
+    font-family:var(--read); font-size:19px; line-height:1.72;
+    -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
+  }
+  a{ color:inherit; }
+  .wrap{ width:100%; max-width:720px; margin:0 auto; padding:0 26px; }
+  .eyebrow{ font-family:var(--mono); font-size:12px; letter-spacing:.18em; text-transform:uppercase; color:var(--amber); }
+
+  /* nav */
+  header.nav{ position:sticky; top:0; z-index:50; background:rgba(16,16,36,.72);
+    backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); border-bottom:1px solid var(--hairline-2); }
+  .nav-inner{ width:100%; max-width:1080px; margin:0 auto; padding:0 26px; height:64px;
+    display:flex; align-items:center; justify-content:space-between; }
+  .wordmark{ font-family:var(--serif); font-weight:900; font-size:21px; color:var(--ivory);
+    display:inline-flex; align-items:baseline; letter-spacing:-.01em; }
+  .wordmark .dot{ color:var(--amber); } .wordmark .daily{ font-weight:600; }
+  .wordmark-img{ height:26px; width:auto; display:block; }
+  .back{ font-family:var(--mono); font-size:13px; color:var(--ivory-dim); }
+  .back:hover{ color:var(--ivory); }
+  .back::before{ content:"← "; color:var(--amber); }
+
+  .kicker{ font-family:var(--mono); font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--amber); }
+  h1{ font-family:var(--serif); font-weight:900; font-size:clamp(34px,5.4vw,54px); line-height:1.05;
+    letter-spacing:-.02em; margin:16px 0 0; }
+
+  /* motif hero — full-bleed, title overlaid (statement page) */
+  .mast{ position:relative; width:100%; line-height:0; background:var(--navy-deep); overflow:hidden; }
+  .mast img{ width:100%; height:auto; display:block; max-height:72vh; object-fit:cover; object-position:62% center; }
+  .mast::before{ content:""; position:absolute; inset:0;
+    background:linear-gradient(90deg, rgba(16,16,36,.92) 0%, rgba(16,16,36,.60) 38%, rgba(16,16,36,.14) 62%, rgba(16,16,36,0) 80%); }
+  .mast::after{ content:""; position:absolute; left:0; right:0; bottom:0; height:38%;
+    background:linear-gradient(to bottom, rgba(16,16,36,0), var(--navy)); }
+  .mast-text{ position:absolute; z-index:2; line-height:normal;
+    left:max(26px, calc((100% - 1080px)/2 + 26px)); top:50%; transform:translateY(-50%); max-width:min(560px,72%); }
+  .mast-text .kicker{ margin:0 0 16px; }
+  .mast-text h1{ font-family:var(--serif); font-weight:900; color:var(--ivory); margin:0;
+    font-size:clamp(40px,7.4vw,74px); line-height:1.0; letter-spacing:-.02em; text-shadow:0 2px 34px rgba(0,0,0,.5); }
+
+  /* motif body */
+  .motif{ padding:54px 0 10px; }
+  .motif p{ margin:24px 0; }
+  .motif .lede{ color:var(--ivory-soft); }
+  .closing{ font-family:var(--serif); font-weight:600; color:var(--amber);
+    font-size:clamp(24px,4.6vw,34px); line-height:1.25; margin:40px 0 0; letter-spacing:-.01em; }
+
+  /* footer */
+  footer{ border-top:1px solid var(--hairline-2); margin-top:56px; padding:34px 0 60px; }
+  .foot-fine{ font-family:var(--mono); font-size:12px; color:var(--ivory-dim); margin-top:22px; }
+  .foot-fine a{ color:var(--ivory-dim); } .foot-fine a:hover{ color:var(--amber); }
+
+  a:focus-visible, button:focus-visible{ outline:2px solid var(--amber); outline-offset:2px; }
+  @media (prefers-reduced-motion:reduce){ html{ scroll-behavior:auto; } }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a href="/" class="wordmark" aria-label="Prompted.daily home"><img class="wordmark-img" src="/img/wordmark.png" alt="Prompted.daily" /></a>
+    <a href="/#read" class="back">All stories</a>
+  </div>
+</header>
+
+<section class="mast">
+  <img src="/beneath-the-surface/header.jpg" alt="A submarine diving in deep water, amber currents tracing the depths" />
+  <div class="mast-text">
+    <div class="kicker">The Prompted Motif</div>
+    <h1>Beneath the Surface</h1>
+  </div>
+</section>
+
+<main class="wrap motif">
+  <p><span class="lede">Look closely at any Prompted cover and you will find a submarine, ghosted beneath the scene.</span> It is there on purpose, and it is the closest thing this publication has to a creed.</p>
+  <p>Most of what passes for understanding happens on the surface. The headline, the hot take, the number everyone repeats. The surface is where attention lives and where thinking tends to stop. Prompted exists for the layer underneath, the one you only reach by going down: the mechanism beneath the event, the incentive beneath the position, the dependency beneath the strength.</p>
+  <p>The submarine is the part of you that goes there. It moves quietly, with intent, through water no one topside can see into. It does not admire the surface. It explores beneath it.</p>
+  <p>That is the whole method. Arrive at a story with a claim, then dive. Ask what is really moving under it. Let the pressure test whether your belief holds. Surface again with something truer than you carried down.</p>
+  <p>So the sub rides faint in every cover, a standing reminder of the one question this publication asks of everything: what is actually going on beneath this?</p>
+  <p class="closing">Don't just read the news. Go deeper.</p>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="foot-fine"><em>John Andrews teaches at Lenoir-Rhyne University and writes Prompted.daily, a publication about thinking well with AI. He lives in Catawba County, North Carolina.</em></p>
+    <p class="foot-fine"><a href="/">← Prompted.daily</a> · © <span id="yr"></span></p>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
